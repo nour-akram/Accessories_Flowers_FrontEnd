@@ -1,7 +1,17 @@
 import { toast } from "react-hot-toast";
+import axios from "axios";
 
 export const queryErrorHandler = (error: unknown) => {
-  const message = error instanceof Error ? error.message : "An unexpected error occurred";
+  let message = "An unexpected error occurred";
+
+  if (axios.isAxiosError(error)) {
+    message =
+      error.response?.data?.message || error.message || message;
+  } else if (error instanceof Error) {
+    message = error.message;
+  } else if (typeof error === "string") {
+    message = error;
+  }
 
   toast.error(message, {
     duration: 5000,

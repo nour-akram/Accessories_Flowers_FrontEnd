@@ -9,15 +9,16 @@ import {
 import useLanguageDirection from "../hooks/useLanguageDirection";
 import { useTranslation } from "react-i18next";
 import logo from "../assets/logo.png";
+import { useNavigate } from "react-router-dom";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [showLangs, setShowLangs] = useState(false);
   const { lang, toggleLang } = useLanguageDirection();
   const { t } = useTranslation();
-
+  const navigate = useNavigate();
   return (
-    <header className="text-[#D6A615] relative border-b border-[#D6A615] bg-black">
+    <header className="sticky top-0 z-50 text-[#D6A615] border-b border-[#D6A615] bg-black shadow-md">
       <div className="container-fluid mx-auto px-5 py-3 pb-1 flex items-center justify-between">
         <div className="flex items-center gap-5">
           <button
@@ -37,12 +38,18 @@ const Navbar = () => {
           </div>
         </div>
 
-        <div className="text-center">
+        <div
+          className="text-center cursor-pointer"
+          onClick={() => navigate("/")}
+        >
           <img src={logo} alt="logo" className="mx-auto w-18 md:w-23" />
         </div>
 
         <div className="flex items-center gap-5 text-xl relative">
-          <FiUser className="cursor-pointer" />
+          <FiUser
+            className="cursor-pointer"
+            onClick={() => navigate("/profile")}
+          />
           <FiShoppingBag className="cursor-pointer" />
 
           <div className="relative">

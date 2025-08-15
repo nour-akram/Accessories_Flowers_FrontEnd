@@ -1,5 +1,5 @@
 import { AxiosError } from "axios";
-import API from "./api";
+import API from "../lib/axios";
 
 export const getCategoryItems = async (category: string) => {
   try {

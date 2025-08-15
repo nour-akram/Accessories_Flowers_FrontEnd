@@ -8,8 +8,12 @@ i18n.use(initReactI18next).init({
     en: { translation: en },
     ar: { translation: ar },
   },
-  lng: "en", 
+  lng: "en",
   fallbackLng: "en",
+  detection: {
+    order: ["localStorage", "navigator"],
+    lookupLocalStorage: "i18nextLng",
+  },
   interpolation: { escapeValue: false },
 });
 

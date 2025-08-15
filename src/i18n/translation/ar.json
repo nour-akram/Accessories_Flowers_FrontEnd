@@ -6,5 +6,78 @@
   },
   "more": "المزيد",
   "pageNotFound": "الصفحة غير موجودة",
-  "backToHome": "العودة للرئيسية"
+  "backToHome": "العودة للرئيسية",
+  "footer": {
+    "product": "المنتج",
+    "autocapture": "الالتقاط التلقائي",
+    "dataGovernance": "حوكمة البيانات",
+    "virtualEvents": "الفعاليات الافتراضية",
+    "virtualUsers": "المستخدمون الافتراضيون",
+    "behavioralAnalytics": "تحليلات السلوك",
+    "connect": "اتصال",
+    "explore": "استكشاف",
+    "resources": "الموارد",
+    "blog": "المدونة",
+    "documents": "الوثائق",
+    "community": "المجتمع",
+    "communityCentral": "مركز المجتمع",
+    "support": "الدعم",
+    "help": "مساعدة",
+    "myInfo": "معلوماتي",
+    "company": "الشركة",
+    "aboutUs": "معلومات عنا",
+    "partners": "الشركاء",
+    "customers": "العملاء",
+    "contactUs": "اتصل بنا",
+    "rightsReserved": "جميع الحقوق محفوظة."
+  },
+  "subcategories": "التصنيفات الفرعية",
+  "register": {
+    "title": "إنشاء حسابك",
+    "subTitle": "انضم إلينا واستمتع بخدماتنا",
+    "username": "اسم المستخدم",
+    "placeholderUsername": "أدخل اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "placeholderEmail": "أدخل بريدك الإلكتروني",
+    "password": "كلمة المرور",
+    "placeholderPassword": "أدخل كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "placeholderConfirmPassword": "أكد كلمة المرور الخاصة بك",
+    "submitButton": "تسجيل",
+    "Submitting": "...جارٍ الإرسال",
+    "orSingINWith": "أو تسجيل الدخول باستخدام",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "Login": "تسجيل الدخول"
+  },
+  "login":{
+    "title": "مرحبًا بعودتك",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "placeholderPassword": "أدخل كلمة المرور",
+    "loginButton": "تسجيل الدخول",
+    "loadingLogin": "جارٍ تسجيل الدخول...",
+    "forgetPassword": "نسيت كلمة المرور؟",
+    "createAcount":" إنشاء حساب",
+    "orContinueWith":"أو الاستمرار ب"
+  },
+  "forgotPassword": {
+    "title": "نسيت كلمة المرور",
+    "description": "أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة التعيين.",
+    "email": "البريد الإلكتروني",
+    "sending": "جارٍ الإرسال...",
+    "sendLink": "إرسال رابط إعادة التعيين"
+  },
+  "resetPassword": {
+    "title": "إعادة تعيين كلمة المرور",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "placeholderPassword": "********",
+    "saving": "جارٍ الحفظ...",
+    "submit": "إعادة تعيين كلمة المرور"
+  },
+  "verifyEmail": {
+    "verifying": "جارٍ التحقق من البريد الإلكتروني...",
+    "success": "تم التحقق من البريد الإلكتروني. سيتم تحويلك إلى تسجيل الدخول...",
+    "error": "فشل التحقق. يرجى المحاولة مرة أخرى."
+  }
 }

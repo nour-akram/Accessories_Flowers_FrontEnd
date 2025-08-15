@@ -7,6 +7,7 @@ import CategoryCard from "./CategoryCard";
 import { useEffect } from "react";
 import { queryErrorHandler } from "../utils/queryErrorHandler";
 import Loader from "./Loader";
+import { Link } from "react-router-dom";
 
 const CategorySlider = ({
   categoryName,
@@ -22,7 +23,12 @@ const CategorySlider = ({
     }
   }, [error]);
 
-  if (isLoading) return <div className="flex justify-center items-center h-64"><Loader /></div>;
+  if (isLoading)
+    return (
+      <div className="flex justify-center items-center h-64">
+        <Loader />
+      </div>
+    );
 
   const settings = {
     dots: true,
@@ -112,10 +118,13 @@ const CategorySlider = ({
         >
           {categoryName}
         </h2>
-        <div className="text-lg flex items-center cursor-pointer">
+        <Link
+          className="text-lg flex items-center cursor-pointer"
+          to={`/category/${categoryName}`}
+        >
           <span>{t("more")}</span>
           <HiChevronRight className={`text-xl ${isRTL ? "rotate-180" : ""}`} />
-        </div>
+        </Link>
       </div>
       <Slider {...settings}>
         {data?.map((item: CategoryItem, index: number) => {

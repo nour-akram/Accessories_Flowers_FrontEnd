@@ -6,5 +6,78 @@
   },
   "more": "More",
   "pageNotFound": "Page Not Found",
-  "backToHome": "Back to Home"
+  "backToHome": "Back to Home",
+  "footer": {
+    "product": "Product",
+    "autocapture": "Autocapture",
+    "dataGovernance": "Data Governance",
+    "virtualEvents": "Virtual Events",
+    "virtualUsers": "Virtual Users",
+    "behavioralAnalytics": "Behavioral Analytics",
+    "connect": "Connect",
+    "explore": "Explore",
+    "resources": "Resources",
+    "blog": "Blog",
+    "documents": "Documents",
+    "community": "Community",
+    "communityCentral": "Community Central",
+    "support": "Support",
+    "help": "Help",
+    "myInfo": "My info",
+    "company": "Company",
+    "aboutUs": "About us",
+    "partners": "Partners",
+    "customers": "Customers",
+    "contactUs": "Contact us",
+    "rightsReserved": "All rights reserved."
+  },
+  "subcategories":"SubCategories",
+   "register":{
+    "title":"Create Your Account",
+     "subTitle":" Join us and enjoy our services",
+     "username":"Username",
+     "placeholderUsername":"Enter your username",
+     "email":"Email",
+      "placeholderEmail":"Enter your email",
+      "password":"Password",
+      "placeholderPassword":"Enter your password",
+      "confirmPassword":"Confirm Password",
+      "placeholderConfirmPassword":"Confirm your password",
+      "submitButton":"Register",
+      "Submitting":"Submitting...",
+      "orSingINWith":"Or Sign In With",
+      "alreadyHaveAccount":"Already have an account?",
+      "Login":"Login"
+   },
+   "login":{
+    "title": "Welcome Back",
+    "email":"Email",
+    "password":"Password",
+    "placeholderPassword":"Enter your password",
+    "loginButton":"Login",
+    "loadingLogin":"Logging in...",
+    "forgetPassword":"Forgot Password?",
+    "createAcount":" Create account",
+    "orContinueWith":"Or continue with"
+   },
+   "forgotPassword": {
+    "title": "Forgot Password",
+    "description": "Enter your email and we'll send you a reset link.",
+    "email": "Email",
+    "sending": "Sending...",
+    "sendLink": "Send reset link"
+  },
+  "resetPassword": {
+    "title": "Reset Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "placeholderPassword": "********",
+    "saving": "Saving...",
+    "submit": "Reset Password"
+  },
+  "verifyEmail": {
+    "verifying": "Verifying email...",
+    "success": "Email verified. Redirecting to login...",
+    "error": "Verification failed. Please try again."
+  }
 }
